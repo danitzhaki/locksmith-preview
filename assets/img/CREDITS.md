@@ -13,6 +13,6 @@ Photos are used under their licenses. Pexels photos are free for commercial use 
 | emergency-door-open.jpg | https://commons.wikimedia.org/wiki/File:T%C3%BCr%C3%B6ffnung_mit_Fallendraht_durch_den_T%C3%BCrspalt_2026-05-18_02.jpg | Ötzi99 (Wikimedia Commons) | CC BY 4.0 |
 | story-door-tool.jpg | https://commons.wikimedia.org/wiki/File:T%C3%BCr%C3%B6ffnung_mit_Fallendraht_durch_den_T%C3%BCrspalt_2026-05-18_04.jpg | Ötzi99 (Wikimedia Commons) | CC BY 4.0 |
 | story-keypad-installed.jpg | https://commons.wikimedia.org/wiki/File:Schlage_Door_Lock_Keypad_System_Installed.jpg | Larry Spalding (Wikimedia Commons) | CC BY-SA 4.0 |
-| story-phone-call.jpg | https://stocksnap.io/photo/businessman-call-0MQJHREWOL | StockSnap | CC0 1.0 |
+| story-phone-call.jpg | https://www.pexels.com/photo/selective-focus-photography-of-woman-holding-smartphone-on-her-left-ear-1552636/ | Engin Akyurt (Pexels) | Pexels License |
 
 License texts: Pexels https://www.pexels.com/license/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
