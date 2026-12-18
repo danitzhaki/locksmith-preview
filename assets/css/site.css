@@ -230,7 +230,7 @@ img,svg{display:block}
 .contact dl{margin:32px 0 0;display:grid;gap:12px}
 .contact dl div{display:grid;grid-template-columns:6.5rem 1fr;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
 .contact dt{font-weight:800}
-.contact dd{margin:0}
+.contact dd{margin:0;min-width:0;overflow-wrap:anywhere}
 form{background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);padding:clamp(22px,3vw,36px);display:grid;gap:18px;box-shadow:0 30px 60px -40px rgba(29,27,26,.5)}
 .field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .field{display:grid;gap:6px}
@@ -252,7 +252,7 @@ form .btn-ink{justify-self:start}
 .site-footer p,.site-footer li{color:var(--on-dark-2);font-size:1rem}
 .site-footer p{margin-top:10px}
 .site-footer ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}
-.site-footer a{color:var(--on-dark)}
+.site-footer a{color:var(--on-dark);overflow-wrap:anywhere}
 .site-footer .legal{grid-column:1/-1;padding-top:24px;border-top:1px solid var(--dark-3);font-size:.875rem;margin-top:0}
 .site-footer .credits{grid-column:1/-1;font-size:.8125rem;margin-top:-12px}
 
