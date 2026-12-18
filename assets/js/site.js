@@ -85,7 +85,7 @@
   // 4. Reviews carousel: arrows, dots, swipe, pause button.
   //    Autoplay stops on hover, focus, touch, when off screen, when the tab is hidden, and for reduced motion.
   var car=document.querySelector('.carousel');
-  if(car){
+  if(car&&!car.closest('[hidden]')){
     var track=car.querySelector('.track'), slides=track.children, n=slides.length, i=0;
     var dots=document.querySelector('.dots'), pauseBtn=document.querySelector('.car-pause');
     var timer=null, hold=false, userPaused=reduce, visible=false;
