@@ -199,7 +199,7 @@ img,svg{display:block}
 .stars{line-height:0}
 .stars .stars5{color:var(--dark);gap:4px}
 .stars .stars5 svg{width:22px;height:22px}
-.slide blockquote{margin:18px auto 0;max-width:34ch;font-size:clamp(1.3rem,2.3vw,1.875rem);font-weight:800;line-height:1.2;letter-spacing:-.02em}
+.slide blockquote{margin:18px auto 0;max-width:34ch;font-size:clamp(1.3rem,2.3vw,1.875rem);font-weight:800;line-height:1.2;letter-spacing:-.02em;text-wrap:balance}
 .slide .who{margin-top:16px;color:var(--ink-2);font-weight:600}
 .car-controls{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:22px}
 .car-btn{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:2px solid var(--dark);background:var(--card);color:var(--dark);cursor:pointer;transition:background-color .2s,color .2s}
