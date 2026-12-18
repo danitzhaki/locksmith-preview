@@ -135,6 +135,14 @@
       Object.keys(msgs).forEach(function(id){var el=document.getElementById(id);if(!check(el)&&!first)first=el;});
       if(first){e.preventDefault();first.focus();return;}
       var b=form.querySelector('button[type="submit"]');b.disabled=true;b.textContent='Sending…';
+      // The invisible bot check (Turnstile) may still be working: wait for its token (max 8s), then send.
+      var tok=form.querySelector('[name="cf-turnstile-response"]');
+      if(form.querySelector('.cf-turnstile')&&!(tok&&tok.value)){
+        e.preventDefault();
+        var t0=Date.now();
+        (function wait(){var t=form.querySelector('[name="cf-turnstile-response"]');
+          if((t&&t.value)||Date.now()-t0>8000)form.submit();else setTimeout(wait,250);})();
+      }
     });
     window.addEventListener('pageshow',function(){var b=form.querySelector('button[type="submit"]');b.disabled=false;b.textContent='Send request';});
     Object.keys(msgs).forEach(function(id){
