@@ -217,6 +217,9 @@ img,svg{display:block}
 .towns{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .towns li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-weight:700;display:flex;align-items:center;gap:10px}
 .towns svg{width:18px;height:18px;flex:none;color:var(--dark)}
+.towns li.more{grid-column:1/-1;flex-wrap:wrap;justify-content:center;gap:4px 12px;background:var(--dark);border-color:var(--dark);color:var(--on-dark);padding:16px 20px;text-align:center}
+.towns li.more a{color:var(--coral-bright);font-weight:800;text-decoration:none;white-space:nowrap}
+.towns li.more a:hover{text-decoration:underline;text-underline-offset:3px}
 
 /* FAQ */
 .faq .wrap{max-width:920px}
