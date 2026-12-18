@@ -1,4 +1,4 @@
-// [Company] Locksmith: small, dependency-free behaviors.
+// Elite Locksmith Services: small, dependency-free behaviors.
 // Everything works without this file; it only adds polish.
 (function(){
   var root=document.documentElement;
