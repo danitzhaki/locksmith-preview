@@ -16,3 +16,5 @@ Photos are used under their licenses. Pexels photos are free for commercial use 
 | story-phone-call.jpg | https://www.pexels.com/photo/selective-focus-photography-of-woman-holding-smartphone-on-her-left-ear-1552636/ | Engin Akyurt (Pexels) | Pexels License |
 
 License texts: Pexels https://www.pexels.com/license/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+Logo files (logo-wordmark.png, logo-emblem.png, favicon.png) are cut from the owner's own logo, supplied 2026-12-18. logo-wordmark.png is recolored for light backgrounds.

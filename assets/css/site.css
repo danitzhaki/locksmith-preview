@@ -1,4 +1,4 @@
-/* Elite Locksmith Services: warm off-white page, charcoal, coral for calls.
+/* Elite Locksmith Services: warm off-white page, charcoal, logo red for calls.
    Real photos of locksmiths at work. */
 
 /* ---------- Fonts (self-hosted) ---------- */
@@ -17,10 +17,11 @@
   --dark-3:#45403C;
   --on-dark:#FAF7F2;
   --on-dark-2:#CFC7BE;
-  --coral:#FF5A36;        /* calls only (dark text on coral) */
-  --coral-hot:#FF7656;
-  --coral-soft:#FFE7E0;
-  --coral-ink:#C93A1B;    /* coral as text/icon on light */
+  --coral:#D90F1A;        /* logo red: calls only (white text on it) */
+  --coral-hot:#B80C16;    /* hover: a step darker */
+  --coral-bright:#FF4D55; /* red text/icons on dark */
+  --coral-soft:#FDE3E4;
+  --coral-ink:#C40D17;    /* red as text/icon on light */
   --error:#B42318;
 
   --font:"Figtree",system-ui,sans-serif;
@@ -45,7 +46,7 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1.5px}
 img,svg{display:block}
 ::selection{background:var(--dark);color:var(--on-dark)}
 :focus-visible{outline:3px solid var(--dark);outline-offset:3px;border-radius:8px}
-.on-dark :focus-visible,.topbar :focus-visible,.site-footer :focus-visible{outline-color:var(--coral)}
+.on-dark :focus-visible,.topbar :focus-visible,.site-footer :focus-visible{outline-color:var(--coral-bright)}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
 .visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;left:12px;top:-60px;background:var(--dark);color:var(--on-dark);padding:10px 16px;border-radius:8px;font-weight:800;z-index:100}
@@ -55,7 +56,7 @@ img,svg{display:block}
 /* ---------- Buttons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:52px;padding:.8em 1.4em;border-radius:var(--r-btn);font:800 1.0625rem/1 var(--font);text-decoration:none;white-space:nowrap;cursor:pointer;border:2px solid transparent;transition:transform .25s var(--ease-out),box-shadow .25s var(--ease-out),background-color .2s,color .2s,border-color .2s}
 .btn svg{width:1.15em;height:1.15em;flex:none}
-.btn-call{background:var(--coral);color:var(--dark);box-shadow:0 10px 22px -12px rgba(29,27,26,.6)}
+.btn-call{background:var(--coral);color:#fff;box-shadow:0 10px 22px -12px rgba(29,27,26,.6)}
 .btn-call:hover{background:var(--coral-hot);transform:translateY(-2px);box-shadow:0 16px 28px -14px rgba(29,27,26,.7)}
 .btn-call:active{transform:translateY(0)}
 .btn-ghost{border-color:currentColor;background:transparent}
@@ -76,6 +77,9 @@ img,svg{display:block}
 .scrolled .site-header .wrap{min-height:68px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.55rem;letter-spacing:-.03em;text-decoration:none;white-space:nowrap}
 .logo svg{width:36px;height:36px;color:var(--dark)}
+.logo-img img{display:block;height:50px;width:auto}
+.foot-logo{margin:-6px 0 8px -8px}
+.foot-logo img{display:block;width:min(340px,100%);height:auto;mix-blend-mode:lighten}
 .nav{display:flex;gap:28px;font-weight:700;font-size:1.0625rem}
 .nav a{text-decoration:none;position:relative;padding:6px 0;white-space:nowrap}
 .nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--dark);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease-out)}
@@ -89,7 +93,7 @@ img,svg{display:block}
 .hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 55% at 50% 45%,rgba(29,27,26,.45),rgba(29,27,26,0) 70%),linear-gradient(180deg,rgba(29,27,26,.5) 0%,rgba(29,27,26,.62) 55%,rgba(29,27,26,.85) 100%)}
 .hero-copy{position:relative;z-index:2;max-width:880px;padding:0 var(--gutter)}
 .hero h1{font-size:clamp(2.6rem,5.6vw,5rem);font-weight:900;letter-spacing:-.04em;line-height:.98;text-shadow:0 2px 30px rgba(0,0,0,.35)}
-.hero .tagline{margin-top:16px;font-size:clamp(1.25rem,2vw,1.6rem);font-weight:850;color:var(--coral-hot)}
+.hero .tagline{margin-top:16px;font-size:clamp(1.25rem,2vw,1.6rem);font-weight:850;color:var(--coral-bright)}
 .hero .lede{margin:14px auto 0;max-width:36em;font-size:1.1875rem;color:#F1EBE4}
 .hero-btns{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:28px}
 .hero-btns .btn{min-height:60px;font-size:1.1875rem;padding:.8em 1.6em}
@@ -110,8 +114,8 @@ img,svg{display:block}
 .feat p{margin-top:12px;color:var(--ink-2);font-size:1.0625rem}
 .feat.hot{background:var(--dark);color:var(--on-dark);border-color:var(--dark)}
 .feat.hot p{color:var(--on-dark-2)}
-.feat.hot .ic{background:var(--coral);color:var(--dark)}
-.feat.hot a{display:inline-block;margin-top:12px;color:var(--coral-hot);font-weight:800;text-decoration:none}
+.feat.hot .ic{background:var(--coral);color:#fff}
+.feat.hot a{display:inline-block;margin-top:12px;color:var(--coral-bright);font-weight:800;text-decoration:none}
 .feat.hot a:hover{text-decoration:underline}
 
 /* ---------- Sections ---------- */
@@ -142,7 +146,7 @@ img,svg{display:block}
 .svc.urgent .jobs li{border-top-color:var(--dark-3)}
 .svc.urgent .jobs li::before{background:var(--on-dark-2)}
 .svc.urgent .btn{margin-top:18px}
-.badge{position:absolute;left:14px;top:14px;background:var(--coral);color:var(--dark);font-weight:800;font-size:.875rem;padding:6px 12px;border-radius:999px}
+.badge{position:absolute;left:14px;top:14px;background:var(--coral);color:#fff;font-weight:800;font-size:.875rem;padding:6px 12px;border-radius:999px}
 
 /* Towns strip */
 .towns-strip{position:relative;background:var(--dark);color:var(--on-dark);overflow:hidden;padding:20px 0;white-space:nowrap}
@@ -310,6 +314,7 @@ form .btn-ink{justify-self:start}
   .logo{font-size:1.25rem;white-space:normal}
   .logo span{line-height:1;max-width:9em}
   .logo svg{width:28px;height:28px}
+  .logo-img img{height:36px}
   .site-header .full{display:none}
   .site-header .short{display:inline}
   .site-header .btn{min-height:46px;padding:.6em 1em}
